@@ -1,3 +1,3 @@
-# Sidebar test
+# Scripting API
 
-[Transform](#Transform)
+[Transform](/Transform)
