@@ -1,3 +1,3 @@
 # Scripting API
 
-[Transform](/Transform)
+[Transform](./Transform)
