@@ -21,7 +21,7 @@
 
 ## Callbacks
 - [Update and FixedUpdate](./updatecallbacks)
-- [Triggers](./triggers)
+- [Using Triggers](./triggercallbacks)
 
 ## Globals
 - [disabled](./disabledglobals)
