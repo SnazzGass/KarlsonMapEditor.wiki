@@ -1,16 +1,20 @@
 # Scripting API
+
 - [Overview](./overview)
 
 ## Globals
+
 - [disabled](./disabledglobals)
 - [variables](./globalvariables)
 - [methods](./globalmethods)
 
 ## Callbacks
+
 - [Update and FixedUpdate](./updatecallbacks)
 - [Using Triggers](./triggercallbacks)
 
 ## Unity Interfaces
+
 - [Structs](./structs)
 - [Object](./object)
 - [GameObject](./gameobject)
