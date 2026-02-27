@@ -13,6 +13,11 @@
 - [Update and FixedUpdate](./updatecallbacks)
 - [Using Triggers](./triggercallbacks)
 
+## KME Interfaces
+
+- [PlayerMovement](./playermovement)
+- [Trigger](./trigger)
+
 ## Unity Interfaces
 
 - [Structs](./structs)
@@ -26,9 +31,4 @@
 - [RigidBody](./rigidbody)
 - [Collider](./collider)
 - [PhysicsMaterial](./physicsmaterial)
-
-## KME Interfaces
-
-- [PlayerMovement](./playermovement)
-- [Trigger](./trigger)
 
