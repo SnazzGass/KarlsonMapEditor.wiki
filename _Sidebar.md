@@ -4,9 +4,9 @@
 
 ## Globals
 
-- [disabled](./disabledglobals)
-- [variables](./globalvariables)
-- [methods](./globalmethods)
+- [Disabled Lua globals](./disabledglobals)
+- [Variables](./globalvariables)
+- [Methods](./globalmethods)
 
 ## Callbacks
 
