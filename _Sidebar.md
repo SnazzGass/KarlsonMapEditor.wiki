@@ -1,9 +1,8 @@
 # Scripting API
+- [Overview](./overview)
 
-## [Overview](./overview)
-
-## [Unity Interfaces](./interfaces)
-
+## Unity Interfaces
+- [Structs](./structs)
 - [Object](./object)
 - [GameObject](./gameobject)
 - [Component](./component)
@@ -20,6 +19,12 @@
 - [PlayerMovement](./playermovement)
 - [Trigger](./trigger)
 
-## [Callbacks](./callbacks)
+## Callbacks
+- [Update and FixedUpdate](./updatecallbacks)
+- [Triggers](./triggers)
 
-## [Globals](./globals)
+## Globals
+- [disabled](./disabledglobals)
+- [variables](./globalvariables)
+- [methods](./globalmethods)
+
