@@ -32,4 +32,4 @@
 - [Light](./Light)
 - [RigidBody](./RigidBody)
 - [Collider](./Collider)
-- [PhysicsMaterial](./PhysicsMaterial)
+- [PhysicMaterial](./PhysicMaterial)
