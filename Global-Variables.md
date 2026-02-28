@@ -32,7 +32,7 @@ sun.color = Color.new(1, 0.5, 0, 1)
 
 A numerically indexed table of all players in the level. In singleplayer there is only one player, accessible at `Players[1]`. In a KMP level there may be more, and the table can be iterated with `ipairs`.
 
-See [PlayerMovement](./playermovement) for the full player interface.
+See [PlayerMovement](./PlayerMovement) for the full player interface.
 
 ```lua
 -- Singleplayer only
