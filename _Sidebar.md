@@ -1,35 +1,35 @@
 # Scripting API
 
-- [Overview](./overview)
+- [Overview](./Overview)
 
 ## Globals
 
-- [Disabled Lua globals](./disabledglobals)
-- [Variables](./globalvariables)
-- [Methods](./globalmethods)
-- [Karlson Layers](./layers)
+- [Disabled Lua globals](./Disabled-Lua-Globals)
+- [Variables](./Global-Variables)
+- [Methods](./Global-Methods)
+- [Karlson Layers](./Layers)
 
 ## Callbacks
 
-- [Update and FixedUpdate](./updatecallbacks)
-- [Triggers](./triggercallbacks)
+- [Update and FixedUpdate](./Update-Callbacks)
+- [Triggers](./Trigger-Callbacks)
 
 ## KME Interfaces
 
-- [PlayerMovement](./playermovement)
-- [Trigger](./trigger)
-- [LevelObjectData](./levelobjectdata)
+- [PlayerMovement](./PlayerMovement)
+- [Trigger](./Trigger)
+- [LevelObjectData](./LevelObjectData)
 
 ## Unity Interfaces
 
-- [Structs](./structs)
-- [Object](./object)
-- [GameObject](./gameobject)
-- [Component](./component)
-- [Transform](./transform)
-- [Material](./material)
-- [TextMeshPro](./textmeshpro)
-- [Light](./light)
-- [RigidBody](./rigidbody)
-- [Collider](./collider)
-- [PhysicsMaterial](./physicsmaterial)
+- [Structs](./Structs)
+- [Object](./Object)
+- [GameObject](./GameObject)
+- [Component](./Component)
+- [Transform](./Transform)
+- [Material](./Material)
+- [TextMeshPro](./TextMeshPro)
+- [Light](./Light)
+- [RigidBody](./RigidBody)
+- [Collider](./Collider)
+- [PhysicsMaterial](./PhysicsMaterial)
