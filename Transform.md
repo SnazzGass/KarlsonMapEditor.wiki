@@ -1,12 +1,10 @@
-# Transform
-
 The `Transform` component controls the position, rotation, and scale of a game object in the scene. Every game object has a Transform.
 
 ---
 
 ## Accessing Transform
 
-Use the global `Find` function to get a game object by name, then access its transform via the `.transform` property.
+Get a game object or component, then access its transform via the `.transform` property.
 
 ```lua
 local cube = Find("cube_1")
@@ -34,8 +32,6 @@ local t = cube.transform
 | `root` | `Transform` | read only | The topmost transform in the hierarchy. Returns itself if it has no parent. |
 | `childCount` | `number` | read only | The number of direct children this transform has. |
 | `hierarchyCount` | `number` | read only | The total number of transforms in the hierarchy, including this one and all descendants. |
-| `localToWorldMatrix` | `Matrix4x4` | read only | Matrix that transforms a point from local space to world space. |
-| `worldToLocalMatrix` | `Matrix4x4` | read only | Matrix that transforms a point from world space to local space. |
 
 ---
 
@@ -94,7 +90,7 @@ Rotates the transform so its forward vector points at `target`.
 
 ```lua
 local cube = Find("cube_1")
-local target = Find("player")
+local target = Players[1]
 cube.transform.LookAt(target.transform)
 ```
 
@@ -118,7 +114,7 @@ child.transform.SetParent(parent.transform)
 ---
 
 #### `DetachChildren()`
-Unparents all children of this transform. Takes no parameters.
+Unparents all children of this transform.
 
 ```lua
 Find("car").transform.DetachChildren()
@@ -133,7 +129,7 @@ Returns the child transform at the given index.
 |---|---|---|
 | `index` | `number` | Zero-based index of the child. |
 
-Returns: `Transform`
+**Returns:** `Transform` — the child transform at the given index.
 
 ```lua
 local firstChild = Find("car").transform.GetChild(0)
@@ -148,7 +144,7 @@ Returns `true` if this transform is a child or descendant of `parent`.
 |---|---|---|
 | `parent` | `Transform` | The transform to check against. |
 
-Returns: `boolean`
+**Returns:** `boolean` — `true` if this transform is a child or descendant of `parent`, `false` otherwise.
 
 ```lua
 local wheel = Find("wheel")
@@ -167,7 +163,7 @@ Finds a child transform by name. Searches only direct children, not the full des
 |---|---|---|
 | `name` | `string` | The name of the child to find. |
 
-Returns: `Transform` or `nil` if not found.
+**Returns:** `Transform` — the matching child transform, or `nil` if not found.
 
 > **Note:** This is a method on `Transform`, not the global `Find` function. Use this to search within a known parent rather than the whole scene.
 
@@ -192,9 +188,9 @@ Find("cube_1").transform.SetSiblingIndex(0) -- move to the front
 ---
 
 #### `GetSiblingIndex()`
-Returns the position of this transform among its siblings. Takes no parameters.
+Returns the sibling index of this transform.
 
-Returns: `number`
+**Returns:** `number` — the zero-based index of this transform among its siblings.
 
 ```lua
 local i = Find("cube_1").transform.GetSiblingIndex()
@@ -211,7 +207,7 @@ Converts a position from local space to world space.
 |---|---|---|
 | `point` | `Vector3` | The position in local space. |
 
-Returns: `Vector3`
+**Returns:** `Vector3` — the equivalent position in world space.
 
 ```lua
 local worldPos = Find("cube_1").transform.TransformPoint(Vector3.new(0, 1, 0))
@@ -226,7 +222,7 @@ Converts a position from world space to local space.
 |---|---|---|
 | `point` | `Vector3` | The position in world space. |
 
-Returns: `Vector3`
+**Returns:** `Vector3` — the equivalent position in local space.
 
 ```lua
 local cube = Find("cube_1")
@@ -242,7 +238,7 @@ Converts a direction from local space to world space. Not affected by scale.
 |---|---|---|
 | `direction` | `Vector3` | The direction in local space. |
 
-Returns: `Vector3`
+**Returns:** `Vector3` — the equivalent direction in world space.
 
 ```lua
 local worldDir = Find("cube_1").transform.TransformDirection(Vector3.new(0, 0, 1))
@@ -257,7 +253,7 @@ Converts a direction from world space to local space. Not affected by scale.
 |---|---|---|
 | `direction` | `Vector3` | The direction in world space. |
 
-Returns: `Vector3`
+**Returns:** `Vector3` — the equivalent direction in local space.
 
 ```lua
 local localDir = Find("cube_1").transform.InverseTransformDirection(Vector3.new(0, 0, 1))
@@ -272,7 +268,7 @@ Converts a vector from local space to world space. Unlike `TransformDirection`, 
 |---|---|---|
 | `vector` | `Vector3` | The vector in local space. |
 
-Returns: `Vector3`
+**Returns:** `Vector3` — the equivalent vector in world space.
 
 ```lua
 local worldVec = Find("cube_1").transform.TransformVector(Vector3.new(1, 0, 0))
@@ -287,7 +283,7 @@ Converts a vector from world space to local space. Unlike `InverseTransformDirec
 |---|---|---|
 | `vector` | `Vector3` | The vector in world space. |
 
-Returns: `Vector3`
+**Returns:** `Vector3` — the equivalent vector in local space.
 
 ```lua
 local localVec = Find("cube_1").transform.InverseTransformVector(Vector3.new(1, 0, 0))
