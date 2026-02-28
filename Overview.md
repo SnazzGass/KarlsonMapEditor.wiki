@@ -17,7 +17,7 @@ You can construct instances by calling `<type>.new()`.
 local vec = Vector3.new(1, 2, 3)
 ```
 
-For more information, see: [Structs](./structs)
+For more information, see: [Structs](./Structs)
 
 ### Classes
 
