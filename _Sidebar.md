@@ -7,16 +7,18 @@
 - [Disabled Lua globals](./disabledglobals)
 - [Variables](./globalvariables)
 - [Methods](./globalmethods)
+- [Karlson Layers](./layers)
 
 ## Callbacks
 
 - [Update and FixedUpdate](./updatecallbacks)
-- [Using Triggers](./triggercallbacks)
+- [Triggers](./triggercallbacks)
 
 ## KME Interfaces
 
 - [PlayerMovement](./playermovement)
 - [Trigger](./trigger)
+- [LevelObjectData](./levelobjectdata)
 
 ## Unity Interfaces
 
@@ -31,4 +33,3 @@
 - [RigidBody](./rigidbody)
 - [Collider](./collider)
 - [PhysicsMaterial](./physicsmaterial)
-
