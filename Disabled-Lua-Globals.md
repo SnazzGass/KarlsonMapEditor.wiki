@@ -1,5 +1,3 @@
-# Disabled Lua Globals
-
 For security reasons, certain Lua globals are disabled in KME's scripting environment. Attempting to call any of these will result in an error.
 
 ---
