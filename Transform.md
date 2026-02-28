@@ -1,5 +1,7 @@
 The `Transform` component controls the position, rotation, and scale of a game object in the scene. Every game object has a Transform.
 
+**Inherits from:** [Component](./Component)
+
 ---
 
 ## Accessing Transform
